@@ -48,6 +48,13 @@ export default function Navigation() {
                 Vision
               </button>
               <button 
+                onClick={() => scrollToSection('gallery')} 
+                className="text-gray-700 hover:text-primary-blue transition-colors duration-300"
+                data-testid="nav-gallery"
+              >
+                Gallery
+              </button>
+              <button 
                 onClick={() => scrollToSection('about')} 
                 className="text-gray-700 hover:text-primary-blue transition-colors duration-300"
                 data-testid="nav-about"
@@ -101,6 +108,13 @@ export default function Navigation() {
               data-testid="mobile-nav-vision"
             >
               Vision
+            </button>
+            <button 
+              onClick={() => scrollToSection('gallery')} 
+              className="block w-full text-left text-gray-700 hover:text-primary-blue transition-colors duration-300"
+              data-testid="mobile-nav-gallery"
+            >
+              Gallery
             </button>
             <button 
               onClick={() => scrollToSection('about')} 

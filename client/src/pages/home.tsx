@@ -1,6 +1,7 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
 import IntroVideo from "@/components/intro-video";
+import IndustryGallery from "@/components/industry-gallery";
 import AboutSection from "@/components/about-section";
 import ServicesSection from "@/components/services-section";
 import ProofOfConcept from "@/components/proof-of-concept";
@@ -14,6 +15,7 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <IntroVideo />
+      <IndustryGallery />
       <AboutSection />
       <ServicesSection />
       <ProofOfConcept />
